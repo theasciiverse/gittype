@@ -3,7 +3,7 @@
 This is the Asciiverse edition of gittype, Yuji Ueki's (unhappychoice)
 typing game that turns source code into challenges (Rust, Ratatui, 2025
 on, MIT), from github.com/unhappychoice/gittype (the `upstream` remote) at
-release v0.10.4 (`a29fd91`, 2026-10-31). The `asciiverse` branch carries
+release v0.10.5 (`c5e7743`, 2026-11-14), merged on 2026-12-21. The `asciiverse` branch carries
 the changes below; the code changes are written to go upstream.
 
 ## Code
