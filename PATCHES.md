@@ -46,7 +46,7 @@ project of your own, gittype types that instead, as upstream.
 
 - `.github/workflows/asciiverse-release.yml` (after ttyper's): Linux
   x86-64 and ARM64 static (musl) in Alpine, with libgit2, OpenSSL and
-  SQLite built in; macOS x86-64 and ARM64; Windows x86-64; every archive
+  SQLite built in; macOS x86-64 and ARM64; Windows x86-64 and ARM64; every archive
   with `samples/`; SHA256SUMS; built with `GITTYPE_NO_UPDATE_CHECK`; runs
   on `*-av.*` tags.
 - `asciiverse/record.sh` and `asciiverse/drive.py` record
